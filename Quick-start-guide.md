@@ -37,7 +37,7 @@ Once the installation is complete, you **MUST** set the wgsappgo.exe program in 
 ![image](https://github.com/TheMajorBBS/MBBS-v10/assets/80726441/783b73c2-ca32-406e-aaf8-3d2a31b1545f)
 
 # Start your BBS!
-Start your BBS by selecting the icon in Windows and selecting yes to when prompted by Windows User Control.
+Start your BBS by selecting the icon in Windows and selecting yes when prompted by Windows User Control.
 
 The first time the console launches, the screen will likely be the wrong sized, causing the console to display incorrectly.  To fix this, right-click on the title bar and change the layout options so that the **window size is 80x25** and select **Raster Fonts**.
 
