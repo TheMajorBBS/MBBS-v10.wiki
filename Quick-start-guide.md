@@ -31,7 +31,7 @@ Next, select the destination directory for the installation
 
 Once the installation is complete, click finish.
 
-# First step
+# First step - DO NOT SKIP!
 Once the installation is complete, you **MUST** set the wgsappgo.exe program in C:\BBSV10 to run as an Administrator.  Failure to do this will cause the BBS not to launch or result in Btrieve errors.  See example below.
 
 ![image](https://github.com/TheMajorBBS/MBBS-v10/assets/80726441/783b73c2-ca32-406e-aaf8-3d2a31b1545f)
