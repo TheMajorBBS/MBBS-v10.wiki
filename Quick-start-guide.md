@@ -3,6 +3,7 @@ Prior to running the installer, please ensure you have your activation code avai
 
 After entering the provided activation code, you will be presented with the following configuration page:
 
+## System Configuration
 ![image](https://github.com/TheMajorBBS/MBBS-v10/assets/80726441/0029bd47-3c29-45e8-b2be-c328fe28d0d4)
 
 Complete all fields, noting:
@@ -12,12 +13,16 @@ Complete all fields, noting:
 
 For example, the official demo site has 'bbs' as the hostname and 'themajorbbs.com' as the domain name.
 
+
+## Accounting Model
 Next, you are required to select the type of system accounting model you wish to apply.  This will define the user classes and sign-up settings for your BBS.  This can be changed at a later time if required.
 
 ![image](https://github.com/TheMajorBBS/MBBS-v10/assets/80726441/5b3b0c6d-a2a6-42de-afdf-006dba2e637b)
 
 Today, most Sysops set their system to Public, allowing anyone to sign-up and use the BBS.  If you wish to run a system that is closed and only available to a small group of people, select Private.
 
+
+## Installation location
 Next, select the destination directory for the installation
 
 ![image](https://github.com/TheMajorBBS/MBBS-v10/assets/80726441/b4b6044b-ffe9-4395-b5d3-5ecd6ed5e85d)
