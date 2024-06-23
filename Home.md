@@ -1,1 +1,1 @@
-Welcome to the MBBS-v10 wiki!
+Welcome to the MBBS v10 wiki!
