@@ -87,14 +87,15 @@ With the TOP menu item selected, press F2 to edit the menu, then find a free ent
 Keep pressing down until you get to the 'Return to Menu Tree?' option and press enter.
 
 Once this is complete, using the arrow keys you will see the new GAMES menu item in the Menu Tree Editor, see example below.
+
 ![image](https://github.com/TheMajorBBS/MBBS-v10/assets/80726441/ab7b29ce-03f7-4071-b22e-ce273bec863e)
 
 Next, with the GAMES menu item selected, press F2. Select Menu Page then leave the default options and put 'Games' in the Page Title.
 
-Then, under Menu Select Options in position 1 press B and enter details as we did in the top menu, see below example:
+Then, under Menu Select Options in position 1 press B and enter details as we did in the top menu, see example below.
 ![image](https://github.com/TheMajorBBS/MBBS-v10/assets/80726441/84c4e48d-2a8e-4378-85b2-37f8006f15be)
 
-Save and return to the menu tree as done previously.  Finally, you will need to edit the newly created BATTLEDROIDS menu by selecting it (use the left and right arrow keys to navigate to sub-items) and pressing F2 again.  When prompted, select Module Page.  Leave the default options and when you get to Module Name, select BattleDroids from the drop-down list. Select 'Return to Menu Tree'. See below example.
+Save and return to the menu tree as done previously.  Finally, you will need to edit the newly created BATTLEDROIDS menu by selecting it (use the left and right arrow keys to navigate to sub-items) and pressing F2 again.  When prompted, select Module Page.  Leave the default options and when you get to Module Name, select BattleDroids from the drop-down list. Select 'Return to Menu Tree'. See example below.
 
 ![image](https://github.com/TheMajorBBS/MBBS-v10/assets/80726441/07cbe778-0c8c-4805-9bd2-9eae1f13b033)
 
