@@ -102,4 +102,10 @@ Save and return to the menu tree as done previously.  Finally, you will need to 
 Press F10 to exit the Menu Tree Editor.
 
 Once you log into your BBS, you will see the newly created Games menu option and when you select it, you will see BattleDroids which you can now select and play.
- 
+
+# Troubleshooting
+
+If after a BBS crash or not setting Administrator permissions you are unable to restart the BBS, it is likely because the Btrieve engine is still running.  Please manually close it using task manager (right click MDKE Workstation -> End task) and try to re-start the BBS. See below example:
+
+
+![MKDE](https://github.com/user-attachments/assets/2b01d8f9-d751-4e9f-974c-fb41021a24f4)
