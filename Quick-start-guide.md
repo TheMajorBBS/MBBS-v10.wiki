@@ -63,7 +63,7 @@ Initially, your system is setup to have two channels (incoming lines) available 
 ![image](https://github.com/TheMajorBBS/MBBS-v10/assets/80726441/b5e133a8-a53e-4b1d-8286-faa3b99aa9fd)
 
 ## Enabling or Disabling modules
-If you wish to enable/disable specific modules, run WGSDMOD.EXE from the BBS installation directory.  You will see two lists, the one on the left listing modules that are currently enabled, and the one on the right listing disabled modules. See below example.
+If you wish to enable/disable specific modules, run WGSDMOD.EXE from the BBS installation directory.  You will see two lists, the one on the left lists modules that are currently enabled, and the one on the right lists disabled modules. See below example.
 
 ![image](https://github.com/TheMajorBBS/MBBS-v10/assets/80726441/8d6d719d-d77d-4dfa-8f8e-97df01ae8f8f)
 
@@ -102,6 +102,21 @@ Save and return to the menu tree as done previously.  Finally, you will need to 
 Press F10 to exit the Menu Tree Editor.
 
 Once you log into your BBS, you will see the newly created Games menu option and when you select it, you will see BattleDroids which you can now select and play.
+
+## Connecting to MajorLink
+
+If you wish to connect your BBS to MajorLink (our inter-BBS network, allowing users across MBBS systems to communicate in real time via Teleconference or via distributed forums), please follow these steps:
+
+- Ensure your BBS is setup and configured correctly.  Pay particular note to ensuring the BBS Name, hostname and domain are set correctly.
+- Run WGSDMOD.EXE from the BBS installation directory.  
+
+You will see two lists, the one on the left lists modules that are currently enabled, and the one on the right lists disabled modules. See below example.
+
+<img width="641" height="400" alt="image" src="https://github.com/user-attachments/assets/bf618f31-93f9-4705-840c-1de1407ebe2b" />
+
+Use TAB to move between the two lists, highlight one of the MajorLink modules (Client, Messaging and Teleconference) and press enter.  The highlighted module will be moved to the other side.  **You must enable all three for MajorLink to work correctly**. Once complete, use ALT-X to exit.
+
+**Note: DO NOT enable any of the pre-disabled (such as ActiveHTML, C/S, Worldwide Web, etc) as these have been removed in MBBS v10.  Doing so will cause your BBS to crash.**
 
 # Troubleshooting
 
