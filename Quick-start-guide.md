@@ -39,7 +39,7 @@ Once the installation is complete, you **MUST** set the wgsappgo.exe program in 
 # Start your BBS!
 Start your BBS by selecting the icon in Windows and selecting yes when prompted by Windows User Control.
 
-The first time the console launches, the screen will likely be the wrong sized, causing the console to display incorrectly.  To fix this, right-click on the title bar and change the layout options so that the **window size is 80x25** and select **Raster Fonts**.
+The first time the console launches, the screen will likely be the wrong size, causing the console to display incorrectly.  To fix this, right-click on the title bar and change the layout options so that the **window size is 80x25** and select **Raster Fonts**.
 
 # The Console Interface
 Once your BBS starts, you will see the original console interface. See example below.
